@@ -1,0 +1,11 @@
+{
+  "--install --add-users --sample-forms` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users --sample-forms` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  ".ddev.site, or with `--runtime docker` or `--runtime kubernetes`": ".ddev.site، أو بـ `--runtime docker` أو `--runtime kubernetes`",
+  "&& ddev drush webform:export": "&& ddev drush webform:export",
+  "` sets up webship-js with the Webform step pack, which brings the Drupal Core pack and the mail catcher's pack along; `--run` runs the suite.": "` يجهّز webship-js مع حزمة خطوات Webform، التي تجلب معها حزمة Drupal Core وحزمة صندوق البريد؛ ويشغّل `--run` مجموعة الاختبارات.",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "`bash cmd-webform-project.sh": "`bash cmd-webform-project.sh",
+  "in a container like every other project: on DDEV by default, at https://": "في حاوية مثل أي مشروع آخر: على DDEV افتراضيًا، على https://",
+  "The module's Drush commands run in the container: `cd": "تعمل أوامر Drush الخاصة بالوحدة في الحاوية: `cd",
+  "Webform": "Webform"
+}

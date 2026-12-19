@@ -1,7 +1,7 @@
 {
   "name": "@webship.co/workspace-webform",
   "version": "1.0.0",
-  "description": "Webform for Webship Workspace: a Drupal site with the Webform module, its default accounts and test forms, the Webform step pack in the testing setup, and its AI items.",
+  "description": "Webform for Webship Workspace: the builder (`cmd-webform-project.sh`) in every sites folder, a Drupal site (the core's Drupal builder, ~11.5.0) with the Webform module from drupal.org, the default accounts and the test forms, mail to the project's mail catcher, the Webform step pack wired into the testing setup, and its AI items in their folders: two agents, a skill, a command and two prompts.",
   "main": "dist/src/index.js",
   "types": "dist/src/index.d.ts",
   "license": "ISC",
@@ -71,17 +71,31 @@
         "scripts/args/arg-webform.sh"
       ],
       "machine": [
-        "testing/site.feature"
+        "testing/site.feature",
+        "site/webform-import.php",
+        "site/webform-form-event_registration.yml",
+        "site/webform-form-feedback.yml"
       ]
     },
     "ai": {
-      "agents": [],
-      "skills": [],
-      "commands": [],
-      "prompts": []
+      "agents": [
+        "ai/agents/webform-site-builder.md",
+        "ai/agents/webform-tester.md"
+      ],
+      "skills": [
+        "ai/skills/webform-scenarios"
+      ],
+      "commands": [
+        "ai/commands/webform-test.md"
+      ],
+      "prompts": [
+        "ai/prompts/webform-build-and-test.md",
+        "ai/prompts/webform-form-from-a-brief.md"
+      ]
     },
     "features": [
-      "features/webform.feature"
+      "features/webform.feature",
+      "features/webform-runtimes.feature"
     ],
     "featuresSite": "cmd-webform-project.sh ci-webform --install --add-users --sample-forms --runtime docker",
     "translations": {
