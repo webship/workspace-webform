@@ -1,0 +1,10 @@
+[
+  "--install --add-users --sample-forms` from a sites folder (dev, test, sandboxes, demos):",
+  ".ddev.site, or with `--runtime docker` or `--runtime kubernetes`",
+  "&& ddev drush webform:export",
+  "` sets up webship-js with the Webform step pack, which brings the Drupal Core pack and the mail catcher's pack along; `--run` runs the suite.",
+  "`bash cmd-tools-testing.sh",
+  "`bash cmd-webform-project.sh",
+  "in a container like every other project: on DDEV by default, at https://",
+  "The module's Drush commands run in the container: `cd"
+]
